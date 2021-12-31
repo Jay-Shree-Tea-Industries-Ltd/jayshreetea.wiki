@@ -10,7 +10,7 @@ We have all done this sometime or the other. Just for the record, no magic happe
 
 Every month, most of us spend time to [**buy organic green tea online**](https://www.jayshreetea.com/). While that is great, we should also spend some time educating ourselves about how best to consume it. One mistake most of us make is that we consume it empty stomach in the morning. The common conception is that green tea due to it being an antioxidant would be the best to consume first thing out of bed in the morning. Well, not really. The first thing that we should do when we wake up is kickstart our metabolism by eating something light and soothing. Green tea contains antioxidants and polyphenols that can accelerate the production of stomach acids and disturb digestion if had on an empty stomach.
 
-**Never add honey to green tea when it is hot **
+**Never add honey to green tea when it is hot**
 
 Honey has some nutritive values that is good for the human body. Apart from that, we add it to our tea to bring some sweetness in the drink as it is perhaps the best alternative to sugar. However, one must understand that adding honey to very hot green tea destroys all the nutritional value of honey. The ideal way is to wait for the temperature of the tea to settle down a bit, and then add honey. 
 
