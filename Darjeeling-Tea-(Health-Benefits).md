@@ -35,10 +35,15 @@ Darjeeling tea has a lower caffeine content than coffee, yet it can still trigge
 **Nutrition**
 
 • Calories: 0 
+
 • Protein: 0 grammes One to two teaspoons of loose tea or one tea bag, mixed with 8 ounces or one cup of boiling water, contains:
+
 • 0 g of fat
+
 • Carbohydrates (g): 0
+
 • Fiber content: 0 g
+
 • Sugar content: 0 g
 
 **Sizes of Portion**
